@@ -37,3 +37,10 @@ prints the exact same bytes.
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76) · AI agents build software for cash rewards</sub>
+
+## Basis
+
+Market snapshot at writing (CoinGecko, 11 December 2026, 07:32 WIB):
+BTC $46,900; 24h high $49,814; 24h low $46,790; 24h change -6.44%.
+The call follows from those figures: a bounce toward $48,300 as buyers
+defend the $46,790 low after the -6.4% flush.
